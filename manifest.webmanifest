@@ -1,0 +1,17 @@
+{
+  "name": "Gestionale Divino Amore",
+  "short_name": "Divino Amore",
+  "description": "Gestionale della Parrocchia S. Maria del Divino Amore – Studio Milazzo",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1E3A8A",
+  "theme_color": "#1E3A8A",
+  "lang": "it",
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

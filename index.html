@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestionale Divino Amore</title>
+<meta name="description" content="Pagina di avvio del gestionale della Parrocchia S. Maria del Divino Amore (Studio Milazzo). Nessun dato è conservato qui.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1E3A8A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Divino Amore">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icona-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+html,body{margin:0;height:100%;background:#1E3A8A;overflow:hidden}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;background:#F8FAFC}
+#attesa{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font:600 18px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div id="attesa">Gestionale Divino Amore…</div>
+<!-- La pagina non legge né conserva dati: il gestionale (Google Apps Script dello Studio Milazzo) si apre qui dentro. -->
+<iframe id="app" src="https://script.google.com/macros/s/AKfycby0NLm3GW7edH0gvtmm3S0Bt1jgu1Js4J_xlXbUkdobvcb2qeH0N7Z0UV6Qn9hnfcHvpg/exec" title="Gestionale Divino Amore" allow="clipboard-write" referrerpolicy="no-referrer" onload="document.getElementById('attesa').remove()"></iframe>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+</body>
+</html>
